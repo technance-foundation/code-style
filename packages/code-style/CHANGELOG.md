@@ -1,5 +1,11 @@
 # @technance/code-style
 
+## 1.5.4
+
+### Patch Changes
+
+- [#57](https://github.com/technance-foundation/code-style/pull/57) [`3d25202`](https://github.com/technance-foundation/code-style/commit/3d252020f913d578e68dd4482c0411a8be294059) Thanks [@inf1nite-lo0p](https://github.com/inf1nite-lo0p)! - Publish through npm trusted publishing (OIDC) and name the source repository in package metadata.
+
 ## 1.5.3
 
 ### Patch Changes
