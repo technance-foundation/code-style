@@ -5,7 +5,8 @@
     "description": "📏 Technance code-style: Unified ESLint & Prettier configs for React, Next.js & Nest.js projects",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/technance-foundation/code-style.git"
+        "url": "git+https://github.com/technance-foundation/code-style.git",
+        "directory": "packages/code-style"
     },
     "typesVersions": {
         "*": {
